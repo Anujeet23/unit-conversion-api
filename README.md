@@ -14,7 +14,7 @@ A RESTful ASP.NET Core Web API for converting numerical values between different
 
 ```bash
 # Clone the repository
-git clone <your-repo-url>
+git clone https://github.com/Anujeet23/unit-conversion-api.git
 cd UnitConversionApi
 
 # Start the API
